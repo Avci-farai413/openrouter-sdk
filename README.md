@@ -62,3 +62,4 @@ Set one habit from day one: always build requests through the typed builder, nev
 Openrouter Sdk is an independent client library. Provider names, model IDs, and trademarks belong to their respective owners. Behavior and limits are set by those providers, so confirm current terms and quotas directly with them.
 
 <!-- m:0d390f055f -->
+
